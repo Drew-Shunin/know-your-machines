@@ -1,0 +1,10 @@
+{
+  "name": "know-your-machines",
+  "version": "0.0.1",
+  "title": "know your machines",
+  "author": "drew",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1", "space-age >= 2.1", "? drew-rebalance"],
+  "description": "",
+  "space_travel_required": true
+}

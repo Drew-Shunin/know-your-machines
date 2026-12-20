@@ -39,8 +39,8 @@ end
 pcall(function()
     data.raw["lab"]["biolab"]["factoriopedia_description"] = {
         "factoriopedia-description.biolab",
-        biolab_base_drain,
-        biolab_drain_by_level[#biolab_drain_by_level],
+        tostring(biolab_base_drain),
+        tostring(biolab_drain_by_level[#biolab_drain_by_level]),
     }
 end)
 
@@ -70,8 +70,8 @@ end
 pcall(function()
     data.raw["mining-drill"]["big-mining-drill"]["factoriopedia_description"] = {
         "factoriopedia-description.big-mining-drill",
-        big_mining_drill_base_drain,
-        big_mining_drill_drain_by_level[#big_mining_drill_drain_by_level],
+        tostring(big_mining_drill_base_drain),
+        tostring(big_mining_drill_drain_by_level[#big_mining_drill_drain_by_level]),
     }
 end)
 
